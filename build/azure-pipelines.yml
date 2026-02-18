@@ -24,7 +24,7 @@ extends:
   # For non-production pipelines, use "Unofficial" as defined below.
   # For productions pipelines, use "Official".  template: v1/1ES.Official.PipelineTemplate.yml@1ESPipelineTemplates
   template: v1/1ES.Official.PipelineTemplate.yml@1ESPipelineTemplates
-  parameters:
+     parameters:
     pool:
           name: $(PoolProvider)
           image: 1es-windows-2022
