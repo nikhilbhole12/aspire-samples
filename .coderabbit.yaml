@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+language: "en-US"
+early_access: false
+reviews:
+  profile: "chill"
+  request_changes_workflow: false
+  high_level_summary: true
+  poem: true
+  review_status: true
+  collapse_walkthrough: false
+  auto_review:
+    enabled: true
+    drafts: false
+  path_instructions:
+    # Instructions for files in the 'src/api/' directory
+    - path: sample_csharp_app/*
+      instructions: |
+        Focus the review on SQL best practices, performance considerations, 
+        and adherence to security best practice standards.
+        Ensure proper error handling is implemented.
+        Ensure filenames are numbered for uniqueness.
+chat:
+  auto_reply: true
